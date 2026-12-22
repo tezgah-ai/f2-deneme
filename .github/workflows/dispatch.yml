@@ -1,0 +1,15 @@
+name: deneme-dispatch
+on:
+  workflow_dispatch:
+jobs:
+  kimlik:
+    runs-on: ubuntu-latest
+    steps:
+      - name: kimlik alanlari
+        run: |
+          echo "SURUM: main"
+          echo "ref: ${{ github.ref }}"
+          echo "run_attempt: ${{ github.run_attempt }}"
+          echo "actor: ${{ github.actor }} (${{ github.actor_id }})"
+          echo "triggering_actor: ${{ github.triggering_actor }}"
+          echo "event.sender: ${{ github.event.sender.login }} (${{ github.event.sender.type }})"
