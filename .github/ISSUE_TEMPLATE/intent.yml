@@ -1,0 +1,10 @@
+name: Intent (deneme)
+description: F2-D4a icin; label sablondan gelir.
+labels: ["intent"]
+body:
+  - type: textarea
+    id: metin
+    attributes:
+      label: Metin
+    validations:
+      required: true
