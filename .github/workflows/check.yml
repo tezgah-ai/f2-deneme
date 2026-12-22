@@ -1,0 +1,8 @@
+name: deneme-check
+on:
+  pull_request:
+jobs:
+  deneme-check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ok"
